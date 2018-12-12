@@ -1,12 +1,12 @@
 Inputs:
-Water
-CO2
-Vitamins
+* Water
+* CO2
+* Vitamins
 
 Outputs:
-Oxygen
+* Oxygen
 
 Deconstructed Outputs:
-Vitamins
-Carbs
-Protein
+* Vitamins
+* Carbs
+* Protein
