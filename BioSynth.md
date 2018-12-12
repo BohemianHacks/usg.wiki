@@ -1,0 +1,1 @@
+Animals and plants are able to synthesize various resources in their bodies. Basic resources can be made with normal vitamins. Specific things require consuming ores/resources. A plant could produce protein with no additional inputs outside of higher vitamin usage, but to produce uranium it would need to be planted on uranium ore.
