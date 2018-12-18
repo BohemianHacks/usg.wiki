@@ -5,6 +5,6 @@
 
 # Game Mechanics
 
-[[Animals]]
-[[BioSynth]]
-[[Plants]]
+* [[Animals]]
+* [[BioSynth]]
+* [[Plants]]
